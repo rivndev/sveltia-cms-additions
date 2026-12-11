@@ -12,5 +12,6 @@
   "durable_objects": {
     "bindings": [{ "name": "DURABLE_OBJECT", "class_name": "AdditionsDurableObject" }],
   },
+  "previews": {},
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["AdditionsDurableObject"] }],
 }
